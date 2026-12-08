@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | PatentTrack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header>
+    <h1>PatentTrack</h1>
+    <p>Patent Portfolio Management System</p>
+  </header>
+
+  <nav>
+    <a href="index.html" aria-current="page">Dashboard</a>
+    <a href="patents.html">Patents</a>
+    <a href="deadlines.html">Deadlines</a>
+    <a href="add.html">Add patent</a>
+  </nav>
+
+  <main id="main">
+
+    <section id="summary">
+      <h2>Portfolio at a glance</h2>
+      <p>PatentTrack manages <strong>12,480 patents</strong> filed by 3,860 inventors in 5 jurisdictions.</p>
+
+      <div class="stats">
+        <div class="card">
+          <p class="big">12,480</p>
+          <p>Patents tracked</p>
+        </div>
+        <div class="card">
+          <p class="big">6,240</p>
+          <p>Granted</p>
+        </div>
+        <div class="card">
+          <p class="big">2,310</p>
+          <p>Under examination</p>
+        </div>
+        <div class="card">
+          <p class="big">486</p>
+          <p>Deadlines in next 90 days</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Filing stages: where is PPM-10246?</h2>
+      <p>Every patent goes through the same stages. For example, <mark>Published</mark> is the current stage of <a href="patents.html#records">PPM-10246</a>.</p>
+
+      <ol class="pipeline">
+        <li class="done">Drafting</li>
+        <li class="done">Filed</li>
+        <li class="now">Published</li>
+        <li>Examination</li>
+        <li>Granted</li>
+        <li>Renewal</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Status and jurisdictions</h2>
+
+      <h3>Patents by stage (12,480 in total)</h3>
+      <table>
+        <caption>Number of patents at each stage</caption>
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Patents</th>
+            <th>Share</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Drafting</td>
+            <td>860</td>
+            <td><progress value="860" max="6240">860</progress></td>
+          </tr>
+          <tr>
+            <td>Filed</td>
+            <td>1,920</td>
+            <td><progress value="1920" max="6240">1920</progress></td>
+          </tr>
+          <tr>
+            <td>Published</td>
+            <td>1,150</td>
+            <td><progress value="1150" max="6240">1150</progress></td>
+          </tr>
+          <tr>
+            <td>Examination</td>
+            <td>2,310</td>
+            <td><progress value="2310" max="6240">2310</progress></td>
+          </tr>
+          <tr>
+            <td>Granted</td>
+            <td>6,240</td>
+            <td><progress value="6240" max="6240">6240</progress></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Jurisdiction coverage (patents per region)</h3>
+      <table>
+        <caption>Patents in each jurisdiction</caption>
+        <thead>
+          <tr>
+            <th>Region</th>
+            <th>Patents</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>India (IN)</td>
+            <td>8,940</td>
+          </tr>
+          <tr>
+            <td>United States (US)</td>
+            <td>2,150</td>
+          </tr>
+          <tr>
+            <td>Europe (EP)</td>
+            <td>1,380</td>
+          </tr>
+          <tr>
+            <td>PCT</td>
+            <td>1,020</td>
+          </tr>
+          <tr>
+            <td>Japan (JP)</td>
+            <td>410 planned</td>
+          </tr>
+          <tr>
+            <td>China (CN)</td>
+            <td>360 planned</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p><small>One patent can be filed in more than one region, so the numbers add up to more than 12,480.</small></p>
+    </section>
+
+    <section>
+      <h2>Next deadlines</h2>
+
+      <table>
+        <caption>Nearest actions out of 486 due in the next 90 days (see the <a href="deadlines.html">Deadlines</a> page for the full list)</caption>
+        <thead>
+          <tr>
+            <th>Patent</th>
+            <th>Action</th>
+            <th>Due</th>
+            <th>Urgency</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>PPM-07305</td>
+            <td>Reply to examination report</td>
+            <td>15 Dec 2026</td>
+            <td class="critical">Critical</td>
+          </tr>
+          <tr>
+            <td>PPM-09871</td>
+            <td>Convert provisional to complete</td>
+            <td>20 Jan 2027</td>
+            <td class="soon">Soon</td>
+          </tr>
+          <tr>
+            <td>PPM-10246</td>
+            <td>Enter PCT national phase</td>
+            <td>30 Jun 2027</td>
+            <td class="safe">On track</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+  
+  <footer>
+    <address>Team CodeCrew</address>
+    <p><small>&copy; 2026 PatentTrack. Sample data only.</small></p>
+  </footer>
+
+</body>
+</html>

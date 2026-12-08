@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patents - PatentTrack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- header -->
+  <header>
+    <h1>PatentTrack</h1>
+    <p>Patent Portfolio Management System</p>
+  </header>
+
+  <!-- navbar -->
+  <nav>
+    <a href="index.html">Dashboard</a>
+    <a href="patents.html">Patents</a>
+    <a href="deadlines.html">Deadlines</a>
+    <a href="add.html">Add patent</a>
+  </nav>
+
+  <main>
+
+    <!-- patent records -->
+    <section id="records">
+      <h2>Patent records</h2>
+      <p>We have <b>12,480 patent records</b>. Some of the latest ones are shown below (6 per page).</p>
+
+      <table border="1">
+        <caption>Featured patents (page 1 of 2,080)</caption>
+        <tr>
+          <th>ID</th>
+          <th>Title</th>
+          <th>Inventors</th>
+          <th>Status</th>
+          <th>Jurisdictions</th>
+          <th>Progress</th>
+        </tr>
+        <tr>
+          <td>PPM-04112</td>
+          <td>Solar-Powered Water Purifier</td>
+          <td>Aarav Mehta</td>
+          <td>Granted</td>
+          <td>IN</td>
+          <td>100%</td>
+        </tr>
+        <tr>
+          <td>PPM-07305</td>
+          <td>AI Crop Disease Detector</td>
+          <td>Diya Kapoor, Aarav Mehta</td>
+          <td>Examination</td>
+          <td>IN</td>
+          <td>65%</td>
+        </tr>
+        <tr>
+          <td>PPM-09871</td>
+          <td>Wearable Posture Sensor</td>
+          <td>Rohan Verma</td>
+          <td>Filed</td>
+          <td>IN</td>
+          <td>30%</td>
+        </tr>
+        <tr>
+          <td>PPM-10246</td>
+          <td>Low-Cost Prosthetic Hand</td>
+          <td>Diya Kapoor</td>
+          <td>Published</td>
+          <td>IN, PCT</td>
+          <td>45%</td>
+        </tr>
+        <tr>
+          <td>PPM-12479</td>
+          <td>Biodegradable Packaging Film</td>
+          <td>Rohan Verma</td>
+          <td>Drafting</td>
+          <td>None yet</td>
+          <td>10%</td>
+        </tr>
+        <tr>
+          <td>PPM-12480</td>
+          <td>Smart Helmet Crash Alert</td>
+          <td>Aarav Mehta, Rohan Verma</td>
+          <td>Filed</td>
+          <td>IN, US</td>
+          <td>30%</td>
+        </tr>
+        <tr>
+          <td colspan="6">Showing 6 of 12,480 patents</td>
+        </tr>
+      </table>
+
+      <br>
+
+      <!-- page numbers -->
+      <a href="patents.html">1</a> |
+      <a href="patents.html">2</a> |
+      <a href="patents.html">3</a> |
+      ... |
+      <a href="patents.html">2,080</a> |
+      <a href="patents.html">Next</a>
+
+      <!-- patent family -->
+      <h3>Patent family: PPM-10246</h3>
+      <ul>
+        <li>Priority application (India)
+          <ul>
+            <li>PCT international application
+              <ul>
+                <li>National phase: United States (planned)</li>
+                <li>National phase: Europe (planned)</li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <!-- inventors -->
+    <section id="inventors">
+      <h2>Inventors</h2>
+      <p>3,860 inventors are registered. Here are 3 of them.</p>
+
+      <div class="card">
+        <h4>Aarav Mehta</h4>
+        <p>Mechanical engineer. On PPM-04112, PPM-07305, PPM-12480.</p>
+      </div>
+
+      <div class="card">
+        <h4>Diya Kapoor</h4>
+        <p>Machine learning researcher. On PPM-07305, PPM-10246.</p>
+      </div>
+
+      <div class="card">
+        <h4>Rohan Verma</h4>
+        <p>Electronics designer. On PPM-09871, PPM-12479, PPM-12480.</p>
+      </div>
+    </section>
+
+    <!-- documents -->
+    <section id="documents">
+      <h2>Document references</h2>
+      <p>Over 41,000 documents are linked to patents. Some recent files are listed below.</p>
+
+      <table border="1">
+        <caption>Files linked to featured patents</caption>
+        <tr>
+          <th>Patent</th>
+          <th>Document</th>
+          <th>Version</th>
+          <th>Date</th>
+        </tr>
+        <tr>
+          <td rowspan="2">PPM-10246</td>
+          <td><a href="docs/ppm-10246-specification.pdf" target="_blank">Complete specification</a></td>
+          <td>v3</td>
+          <td>12 Aug 2026</td>
+        </tr>
+        <tr>
+          <td><a href="docs/ppm-10246-pct-request.pdf" target="_blank">PCT request form</a></td>
+          <td>v1</td>
+          <td>02 Oct 2026</td>
+        </tr>
+        <tr>
+          <td>PPM-07305</td>
+          <td><a href="docs/ppm-07305-examination-report.pdf" target="_blank">First examination report</a></td>
+          <td>v1</td>
+          <td>05 Nov 2026</td>
+        </tr>
+      </table>
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer>
+    <p>Team CodeCrew</p>
+    <p>&copy; 2026 PatentTrack. Sample data only.</p>
+  </footer>
+
+</body>
+</html>

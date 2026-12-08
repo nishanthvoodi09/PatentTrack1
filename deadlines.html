@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deadlines | PatentTrack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <!-- header -->
+  <header>
+    <h1>PatentTrack</h1>
+    <p>Patent Portfolio Management System</p>
+  </header>
+
+  <!-- navigation bar -->
+  <nav>
+    <a href="index.html">Dashboard</a>
+    <a href="patents.html">Patents</a>
+    <a href="deadlines.html" aria-current="page">Deadlines</a>
+    <a href="add.html">Add patent</a>
+  </nav>
+
+  <main id="main">
+
+    <!-- upcoming deadlines -->
+    <section>
+      <h2>Upcoming deadlines</h2>
+      <p>486 actions are due in the next 90 days. The most urgent ones are shown below.</p>
+
+      <table>
+        <caption>Sorted by due date (top 4 of 486)</caption>
+        <thead>
+          <tr>
+            <th>Due</th>
+            <th>Patent</th>
+            <th>Action</th>
+            <th>Urgency</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>05 Dec 2026</td>
+            <td>PPM-07305</td>
+            <td>Reply to examination report</td>
+            <td class="critical">Critical</td>
+          </tr>
+          <tr>
+            <td>20 Jan 2027</td>
+            <td>PPM-09871</td>
+            <td>Convert provisional to complete</td>
+            <td class="soon">Soon</td>
+          </tr>
+          <tr>
+            <td>15 Mar 2027</td>
+            <td>PPM-04112</td>
+            <td>Pay annual renewal fee</td>
+            <td class="soon">Soon</td>
+          </tr>
+          <tr>
+            <td>30 Jun 2027</td>
+            <td>PPM-10246</td>
+            <td>Enter PCT national phase</td>
+            <td class="safe">On track</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- workload -->
+    <section>
+      <h2>Workload by month</h2>
+
+      <table>
+        <caption>Deadlines in the next 90 days</caption>
+        <thead>
+          <tr>
+            <th>Month</th>
+            <th>Deadlines</th>
+            <th>Critical</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>December 2026</td>
+            <td>142</td>
+            <td>38</td>
+          </tr>
+          <tr>
+            <td>January 2027</td>
+            <td>171</td>
+            <td>21</td>
+          </tr>
+          <tr>
+            <td>February 2027</td>
+            <td>173</td>
+            <td>12</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td>Total</td>
+            <td>486</td>
+            <td>71</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- renewal fees -->
+    <section>
+      <h2>Renewal fees</h2>
+
+      <table>
+        <caption>Sample fee schedule (Rs.)</caption>
+        <thead>
+          <tr>
+            <th>Patent</th>
+            <th>Year</th>
+            <th>Fee</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>PPM-04112</td>
+            <td>3rd</td>
+            <td><del>1,500</del> <ins>1,200</ins></td>
+          </tr>
+          <tr>
+            <td>PPM-10246</td>
+            <td>2nd</td>
+            <td>1,000</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="2">Total due (sample above)</td>
+            <td>2,200</td>
+          </tr>
+        </tfoot>
+      </table>
+
+      <p><small>Renewals due this quarter for the whole portfolio: 1,214 patents.</small></p>
+    </section>
+
+    <!-- timeline guide -->
+    <section>
+      <h2>Timeline guide</h2>
+      <p>Common time limits in patent law. These are only a rough guide, so always confirm with the patent office.</p>
+
+      <table>
+        <caption>Key time limits</caption>
+        <thead>
+          <tr>
+            <th>Step</th>
+            <th>Usual limit</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Claim priority abroad (Paris Convention)</td>
+            <td>12 months from first filing</td>
+          </tr>
+          <tr>
+            <td>PCT international publication</td>
+            <td>18 months from priority date</td>
+          </tr>
+          <tr>
+            <td>PCT national phase entry</td>
+            <td>About 30 months from priority date</td>
+          </tr>
+          <tr>
+            <td>Patent term</td>
+            <td>20 years from filing date</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- glossary -->
+    <section>
+      <h2>Glossary</h2>
+      <p>Hover over <abbr title="World Intellectual Property Organization">WIPO</abbr> or <abbr title="Patent Cooperation Treaty">PCT</abbr> to see the full form.</p>
+
+      <dl>
+        <dt>Priority date</dt>
+        <dd>The first filing date. Later deadlines are counted from it.</dd>
+
+        <dt>Provisional application</dt>
+        <dd>An early filing that secures a date before the full specification is ready.</dd>
+
+        <dt>National phase</dt>
+        <dd>The stage where a PCT application is taken into individual countries.</dd>
+      </dl>
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer>
+    <address>Team CodeCrew</address>
+    <p><small>&copy; 2026 PatentTrack. Sample data only.</small></p>
+  </footer>
+
+</body>
+</html>

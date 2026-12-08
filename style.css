@@ -1,0 +1,447 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #3a2526;
+  background-color: #d1be9c;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+}
+
+
+header {
+  background-color: #3a2526;
+  color: #f9eae1;
+  padding: 30px 5%;
+  border-bottom: 4px solid #cc8b86;
+}
+
+header h1 {
+  font-size: 36px;
+}
+
+header p {
+  color: #cc8b86;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+
+nav {
+  background-color: #7d4f50;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: #f9eae1;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 15px 22px;
+}
+
+nav a:hover {
+  background-color: #3a2526;
+  color: #cc8b86;
+}
+
+nav a[aria-current] {
+  background-color: #3a2526;
+  color: #cc8b86;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+}
+
+.skip:focus {
+  left: 10px;
+  top: 10px;
+  background-color: #fcf4ee;
+  padding: 8px;
+}
+
+
+main {
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+section {
+  background-color: #f9eae1;
+  border: 1px solid #dcc9bb;
+  border-top: 5px solid #7d4f50;
+  border-radius: 4px;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-size: 25px;
+  margin-bottom: 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #cc8b86;
+}
+
+h3 {
+  font-size: 18px;
+  margin: 15px 0 5px 0;
+  color: #7d4f50;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+ul, ol, dl {
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+dt {
+  font-weight: bold;
+  margin-top: 6px;
+}
+
+a {
+  color: #7d4f50;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #3a2526;
+  background-color: #cc8b86;
+}
+
+blockquote {
+  border-left: 4px solid #cc8b86;
+  padding-left: 12px;
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+mark {
+  background-color: #cc8b86;
+  color: #3a2526;
+  padding: 1px 6px;
+}
+
+
+.stats {
+  display: flex;
+  gap: 15px;
+}
+
+.people {
+  display: flex;
+  gap: 15px;
+}
+
+.stats .card {
+  width: 25%;
+}
+
+.people .card {
+  width: 33%;
+}
+
+.card {
+  background-color: #fcf4ee;
+  border: 1px solid #dcc9bb;
+  border-top: 4px solid #cc8b86;
+  border-radius: 4px;
+  padding: 15px;
+}
+
+.card:hover {
+  border-top-color: #7d4f50;
+  box-shadow: 0 5px 12px #aa998f;
+}
+
+.big {
+  font-family: Georgia, serif;
+  font-size: 40px;
+  font-weight: bold;
+  color: #7d4f50;
+}
+
+.pipeline {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  margin-left: 0;
+  gap: 8px;
+}
+
+.pipeline li {
+  width: 16%;
+  text-align: center;
+  font-size: 14px;
+  background-color: #fcf4ee;
+  border: 1px dashed #aa998f;
+  padding: 10px 4px;
+}
+
+.pipeline li.done {
+  background-color: #7d4f50;
+  color: #f9eae1;
+}
+
+.pipeline li.now {
+  background-color: #cc8b86;
+  border: 2px solid #7d4f50;
+  font-weight: bold;
+}
+
+.tag {
+  padding: 3px 10px;
+  border-radius: 20px;
+  color: white;
+  font-size: 13px;
+  background-color: #7d4f50;
+}
+
+.granted { background-color: #4a6b3f; }
+.exam    { background-color: #54627f; }
+.filed   { background-color: #7d4f50; }
+.pub     { background-color: #6d4c7d; }
+.draft   { background-color: #6b625c; }
+
+.critical {
+  color: #a82a1c;
+  font-weight: bold;
+}
+
+.soon {
+  color: #8a4b08;
+  font-weight: bold;
+}
+
+.safe {
+  color: #3f6b2f;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+  background-color: #fcf4ee;
+}
+
+th, td {
+  border: 1px solid #dcc9bb;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #3a2526;
+  color: #f9eae1;
+}
+
+caption {
+  font-weight: bold;
+  text-align: left;
+  padding-bottom: 8px;
+  color: #7d4f50;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f2dcd5;
+}
+
+tbody tr:hover {
+  background-color: #e8c4be;
+}
+
+tfoot td {
+  font-weight: bold;
+  background-color: #d1be9c;
+}
+
+progress {
+  width: 100%;
+}
+
+figure {
+  margin-bottom: 10px;
+}
+
+figcaption {
+  font-weight: bold;
+}
+
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 8px 0 15px 0;
+}
+
+.pager a {
+  display: block;
+  padding: 6px 12px;
+  border: 1px solid #aa998f;
+  background-color: #fcf4ee;
+  text-decoration: none;
+}
+
+.pager a[aria-current] {
+  background-color: #7d4f50;
+  color: #f9eae1;
+}
+
+section nav {
+  background-color: transparent;
+  position: static;
+  display: block;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+fieldset {
+  background-color: #fcf4ee;
+  border: 1px solid #dcc9bb;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+legend {
+  font-weight: bold;
+  padding: 3px 12px;
+  background-color: #7d4f50;
+  color: #f9eae1;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #aa998f;
+  border-radius: 4px;
+  font-size: 16px;
+  background-color: #fffaf6;
+}
+
+input[type="radio"], input[type="checkbox"] {
+  width: auto;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #7d4f50;
+  background-color: #ffffff;
+}
+
+input[readonly] {
+  background-color: #d1be9c;
+}
+
+button, input[type="submit"], input[type="reset"] {
+  width: auto;
+  margin: 15px 10px 0 0;
+  padding: 10px 25px;
+  border: 1px solid #3a2526;
+  border-radius: 4px;
+  background-color: #7d4f50;
+  color: #f9eae1;
+  font-size: 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+input[type="reset"] {
+  background-color: transparent;
+  color: #3a2526;
+}
+
+button:hover, input[type="submit"]:hover {
+  background-color: #cc8b86;
+  color: #3a2526;
+}
+
+footer {
+  background-color: #3a2526;
+  color: #d1be9c;
+  padding: 25px 5%;
+  text-align: center;
+  border-top: 4px solid #cc8b86;
+}
+
+footer address {
+  font-style: normal;
+  color: #cc8b86;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .stats {
+    flex-wrap: wrap;
+  }
+
+  .stats .card {
+    width: 47%;
+  }
+
+  .people {
+    flex-direction: column;
+  }
+
+  .people .card {
+    width: 100%;
+  }
+
+  .pipeline {
+    flex-direction: column;
+  }
+
+  .pipeline li {
+    width: 100%;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  th, td {
+    padding: 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats {
+    flex-direction: column;
+  }
+
+  .stats .card {
+    width: 100%;
+  }
+
+  header h1 {
+    font-size: 26px;
+  }
+}

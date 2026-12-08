@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add patent | PatentTrack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <!-- header -->
+  <header>
+    <h1>PatentTrack</h1>
+    <p>Patent Portfolio Management System</p>
+  </header>
+
+  <!-- navigation bar -->
+  <nav>
+    <a href="index.html">Dashboard</a>
+    <a href="patents.html">Patents</a>
+    <a href="deadlines.html">Deadlines</a>
+    <a href="add.html" aria-current="page">Add patent</a>
+  </nav>
+
+  <main id="main">
+    <section>
+      <h2>Add a patent record</h2>
+      <p><small>This is only a prototype form. It checks the inputs but cannot save the data because we have no server. Next record ID: PPM-12481.</small></p>
+
+      <form action="add.html" method="get">
+
+        <!-- part 1 -->
+        <fieldset>
+          <legend>Patent details</legend>
+
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title" placeholder="Enter invention title" maxlength="80" required>
+
+          <label for="appno">Application number</label>
+          <input type="text" id="appno" name="appno" value="PPM-12481" readonly>
+
+          <label for="inv">Lead inventor email</label>
+          <input type="email" id="inv" name="inv" placeholder="name@example.com" required>
+
+          <label for="date">Filing date</label>
+          <input type="date" id="date" name="date">
+
+          <label for="count">Number of inventors</label>
+          <input type="number" id="count" name="count" min="1" max="10" value="1">
+        </fieldset>
+
+        <!-- part 2 -->
+        <fieldset>
+          <legend>Stage and type</legend>
+
+          <label for="stage">Current stage</label>
+          <select id="stage" name="stage">
+            <option>Drafting</option>
+            <option selected>Filed</option>
+            <option>Published</option>
+            <option>Examination</option>
+            <option>Granted</option>
+          </select>
+
+          <p>Application type:</p>
+          <input type="radio" id="prov" name="type" value="provisional" checked>
+          <label for="prov">Provisional</label>
+          <input type="radio" id="comp" name="type" value="complete">
+          <label for="comp">Complete</label>
+        </fieldset>
+
+        <!-- part 3 -->
+        <fieldset>
+          <legend>Jurisdictions</legend>
+          <label><input type="checkbox" name="j" value="IN" checked> India (IN)</label>
+          <label><input type="checkbox" name="j" value="US"> United States (US)</label>
+          <label><input type="checkbox" name="j" value="EP"> Europe (EP)</label>
+          <label><input type="checkbox" name="j" value="PCT"> PCT</label>
+        </fieldset>
+
+        <!-- part 4 -->
+        <fieldset>
+          <legend>Extras</legend>
+
+          <label for="pot">Commercial potential (0 to 10)</label>
+          <input type="range" id="pot" name="pot" min="0" max="10">
+
+          <label for="file">Specification file</label>
+          <input type="file" id="file" name="file">
+
+          <label for="notes">Notes</label>
+          <textarea id="notes" name="notes" rows="5" cols="40"></textarea>
+
+          <label for="prog">Draft completion</label>
+          <progress id="prog" value="10" max="100">10%</progress>
+        </fieldset>
+
+        <!-- buttons -->
+        <input type="submit" value="Save patent">
+        <input type="reset" value="Clear form">
+
+      </form>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer>
+    <address>Team CodeCrew</address>
+    <p><small>&copy; 2026 PatentTrack. Sample data only.</small></p>
+  </footer>
+
+</body>
+</html>
